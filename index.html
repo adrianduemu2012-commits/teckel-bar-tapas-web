@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Teckel Bar & Tapas en Córdoba. Tapas caseras, raciones, tostas y buen ambiente en el centro. Consulta nuestra carta, precios y reserva tu mesa por teléfono o WhatsApp.">
+  <meta name="theme-color" content="#F6EFE7">
+  <title>Teckel Bar & Tapas | Córdoba</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="logo.jpg" type="image/jpeg">
+</head>
+<body>
+  <!-- Barra de progreso de scroll -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"><span class="scroll-progress-bar" id="scrollProgressBar"></span></div>
+
+  <!-- Top bar -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span class="topbar-item">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 12-9 12S3 17 3 10a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+        C. Córdoba de Veracruz, 1 · Centro, Córdoba
+      </span>
+      <a class="topbar-item topbar-link" href="tel:+34657245383">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.15 12.81 19.79 19.79 0 0 1 1.08 4.16 2 2 0 0 1 3.06 2h3a2 2 0 0 1 2 1.72c.13 1 .37 1.98.72 2.92a2 2 0 0 1-.45 2.11L7.09 10a16 16 0 0 0 6.91 6.91l1.27-1.27a2 2 0 0 1 2.11-.45c.94.35 1.92.59 2.92.72A2 2 0 0 1 22 17.92z"/></svg>
+        657 24 53 83
+      </a>
+    </div>
+  </div>
+
+  <!-- Header / Nav -->
+  <header class="site-header" id="inicio">
+    <nav class="nav container">
+      <a class="brand" href="#inicio" aria-label="Teckel Bar y Tapas inicio">
+        <img src="logo.jpg" alt="Logo de Teckel Bar y Tapas" class="brand-logo" width="52" height="52">
+        <span class="brand-name">Teckel <small>Bar &amp; Tapas</small></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links" id="navLinks">
+        <a href="#especialidades" class="nav-link">Especialidades</a>
+        <a href="#platos" class="nav-link">Platos</a>
+        <a href="#fotos" class="nav-link">Fotos</a>
+        <a href="#carta" class="nav-link">La carta</a>
+        <a href="#reservas" class="nav-link">Reservas</a>
+        <a href="#horario" class="nav-link">Horario</a>
+        <a href="#contacto" class="nav-link nav-link-cta">Llamar</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-bg" aria-hidden="true">
+      <span class="blob blob-a"></span>
+      <span class="blob blob-b"></span>
+      <span class="paw paw-1">🐾</span>
+      <span class="paw paw-2">🐾</span>
+    </div>
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">Tapas con cariño en el centro de Córdoba</p>
+        <h1>El sitio pequeño con <span class="highlight">sabor grande</span>.</h1>
+        <p class="hero-lead">
+          En <strong>Teckel Bar &amp; Tapas</strong> te esperamos con tapas caseras, raciones para compartir y ese ambiente de barrio que apetece repetir. Ven a picar algo, a celebrar o a quedarte un ratito más.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="tel:+34657245383">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.15 12.81 19.79 19.79 0 0 1 1.08 4.16 2 2 0 0 1 3.06 2h3a2 2 0 0 1 2 1.72c.13 1 .37 1.98.72 2.92a2 2 0 0 1-.45 2.11L7.09 10a16 16 0 0 0 6.91 6.91l1.27-1.27a2 2 0 0 1 2.11-.45c.94.35 1.92.59 2.92.72A2 2 0 0 1 22 17.92z"/></svg>
+            Llamar y reservar
+          </a>
+          <a class="btn btn-secondary" href="#carta">Ver la carta</a>
+        </div>
+        <div class="hero-trust">
+          <div class="trust-pill">
+            <span class="stars" aria-hidden="true">★★★★★</span>
+            <span><strong>4,1</strong> en Google <span class="muted">(282 reseñas)</span></span>
+          </div>
+          <div class="trust-pill">
+            <span class="trust-dot" aria-hidden="true"></span>
+            <span>En pleno centro de Córdoba</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-photo-collage">
+          <div class="hero-photo-main">
+            <img src="img/gm-09.jpg" alt="Foto real de Teckel Bar &amp; Tapas en Google Maps" loading="eager" decoding="async" fetchpriority="high" width="960" height="540">
+            <div class="hero-photo-caption">📍 Teckel Bar &amp; Tapas · Córdoba</div>
+          </div>
+          <div class="hero-photo-side">
+            <img src="img/gm-01.jpg" alt="Tapas y platos de Teckel Bar &amp; Tapas" loading="lazy" decoding="async" width="480" height="640">
+            <img src="img/gm-07.jpg" alt="Ambiente de Teckel Bar &amp; Tapas" loading="lazy" decoding="async" width="640" height="480">
+          </div>
+          <div class="hero-logo-badge">
+            <img src="logo.jpg" alt="Logo de Teckel Bar y Tapas" width="72" height="72">
+          </div>
+        </div>
+      </div>
+    </div>
+    <a class="scroll-hint" href="#especialidades" aria-label="Bajar a especialidades">
+      <span>Descubre más</span>
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+    </a>
+  </section>
+  <!-- Specialties / Otro apartado -->
+  <section class="section section-soft" id="especialidades">
+    <div class="container">
+      <div class="section-head section-head-center">
+        <p class="eyebrow">Para todos los gustos</p>
+        <h2>Lo que nos hace <span class="highlight">especiales</span></h2>
+        <p class="section-lead">Buena materia prima, raciones generosas y una carta pensada para compartir. Aquí tienes un bocado de lo que te espera.</p>
+      </div>
+      <div class="cards-grid">
+        <article class="feature-card">
+          <div class="feature-icon">🥗</div>
+          <h3>Para empezar fresco</h3>
+          <p>Ensaladas, salmorejo y entrantes ligeros para abrir el apetito con buen pie.</p>
+          <span class="feature-note">Como nuestra ensaladilla o el tomate con ventresca</span>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon">🍞</div>
+          <h3>Tostas y molletes</h3>
+          <p>El bocado perfecto para el vermú o una cena informal: sencillo, sabroso y al momento.</p>
+          <span class="feature-note">Anchoa, salmón, jamón ibérico y más</span>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon">🍳</div>
+          <h3>Raciones con fundamento</h3>
+          <p>Revueltos, fritos caseros y platos para compartir que siempre sientan bien.</p>
+          <span class="feature-note">Croquetas, carrillada, rabo de toro...</span>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon">🤍</div>
+          <h3>Ambiente de barrio</h3>
+          <p>Un bar cercano en el centro, con trato amable y ganas de que vuelvas.</p>
+          <span class="feature-note">Acceso y baño adaptados para silla de ruedas</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Platos en 3D (fotos reales de Google Maps) -->
+  <section class="section" id="platos">
+    <div class="container">
+      <div class="section-head section-head-center">
+        <p class="eyebrow">Para abrir el apetito</p>
+        <h2>Platos con <span class="highlight">toque 3D</span></h2>
+        <p class="section-lead">Fotos reales del sitio (Google Maps) mostradas en tarjetas 3D ligeras. Toca una foto para verla en grande.</p>
+      </div>
+      <div class="dish-3d-grid">
+        <button class="dish-card gallery-item" type="button" data-full="img/gm-01.jpg" data-alt="Plato de Teckel Bar y Tapas">
+          <div class="dish-card-inner">
+            <img src="img/gm-01.jpg" alt="Plato de Teckel Bar y Tapas - foto real" loading="lazy" decoding="async" width="480" height="640">
+            <div class="dish-card-info"><span class="dish-tag">Foto real</span><h3>Tapas de la casa</h3></div>
+          </div>
+        </button>
+        <button class="dish-card gallery-item" type="button" data-full="img/gm-03.jpg" data-alt="Plato de Teckel Bar y Tapas">
+          <div class="dish-card-inner">
+            <img src="img/gm-03.jpg" alt="Plato de Teckel Bar y Tapas - foto real" loading="lazy" decoding="async" width="480" height="640">
+            <div class="dish-card-info"><span class="dish-tag">Foto real</span><h3>Raciones para compartir</h3></div>
+          </div>
+        </button>
+        <button class="dish-card gallery-item" type="button" data-full="img/gm-04.jpg" data-alt="Plato de Teckel Bar y Tapas">
+          <div class="dish-card-inner">
+            <img src="img/gm-04.jpg" alt="Plato de Teckel Bar y Tapas - foto real" loading="lazy" decoding="async" width="480" height="640">
+            <div class="dish-card-info"><span class="dish-tag">Foto real</span><h3>El sabor de Teckel</h3></div>
+          </div>
+        </button>
+        <button class="dish-card gallery-item" type="button" data-full="img/gm-05.jpg" data-alt="Plato de Teckel Bar y Tapas">
+          <div class="dish-card-inner">
+            <img src="img/gm-05.jpg" alt="Plato de Teckel Bar y Tapas - foto real" loading="lazy" decoding="async" width="480" height="640">
+            <div class="dish-card-info"><span class="dish-tag">Foto real</span><h3>Para picar</h3></div>
+          </div>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Galería de fotos reales de Google Maps -->
+  <section class="section" id="fotos">
+    <div class="container">
+      <div class="section-head section-head-center">
+        <p class="eyebrow">Así se ve el local</p>
+        <h2>Fotos <span class="highlight">reales</span> de Teckel</h2>
+        <p class="section-lead">Imágenes del bar y sus platos publicadas en Google Maps. Pulsa sobre cualquier foto para verla en grande.</p>
+      </div>
+      <div class="gallery-grid">
+        <button class="gallery-item gallery-item-tall" type="button" data-full="img/gm-01.jpg" data-alt="Teckel Bar y Tapas - foto 1"><img src="img/gm-01.jpg" alt="Foto de Teckel Bar y Tapas en Google Maps" loading="lazy" decoding="async" width="480" height="640"><span class="gallery-zoom">+</span></button>
+        <button class="gallery-item" type="button" data-full="img/gm-07.jpg" data-alt="Teckel Bar y Tapas - foto 2"><img src="img/gm-07.jpg" alt="Foto de Teckel Bar y Tapas en Google Maps" loading="lazy" decoding="async" width="640" height="480"><span class="gallery-zoom">+</span></button>
+        <button class="gallery-item" type="button" data-full="img/gm-09.jpg" data-alt="Teckel Bar y Tapas - foto 3"><img src="img/gm-09.jpg" alt="Foto de Teckel Bar y Tapas en Google Maps" loading="lazy" decoding="async" width="960" height="540"><span class="gallery-zoom">+</span></button>
+        <button class="gallery-item" type="button" data-full="img/gm-02.jpg" data-alt="Teckel Bar y Tapas - foto 4"><img src="img/gm-02.jpg" alt="Foto de Teckel Bar y Tapas en Google Maps" loading="lazy" decoding="async" width="480" height="640"><span class="gallery-zoom">+</span></button>
+        <button class="gallery-item gallery-item-tall" type="button" data-full="img/gm-03.jpg" data-alt="Teckel Bar y Tapas - foto 5"><img src="img/gm-03.jpg" alt="Foto de Teckel Bar y Tapas en Google Maps" loading="lazy" decoding="async" width="480" height="640"><span class="gallery-zoom">+</span></button>
+        <button class="gallery-item" type="button" data-full="img/gm-04.jpg" data-alt="Teckel Bar y Tapas - foto 6"><img src="img/gm-04.jpg" alt="Foto de Teckel Bar y Tapas en Google Maps" loading="lazy" decoding="async" width="480" height="640"><span class="gallery-zoom">+</span></button>
+        <button class="gallery-item" type="button" data-full="img/gm-05.jpg" data-alt="Teckel Bar y Tapas - foto 7"><img src="img/gm-05.jpg" alt="Foto de Teckel Bar y Tapas en Google Maps" loading="lazy" decoding="async" width="480" height="640"><span class="gallery-zoom">+</span></button>
+        <button class="gallery-item gallery-item-tall" type="button" data-full="img/gm-06.jpg" data-alt="Teckel Bar y Tapas - foto 8"><img src="img/gm-06.jpg" alt="Foto de Teckel Bar y Tapas en Google Maps" loading="lazy" decoding="async" width="480" height="640"><span class="gallery-zoom">+</span></button>
+        <button class="gallery-item" type="button" data-full="img/gm-08.jpg" data-alt="Teckel Bar y Tapas - foto 9"><img src="img/gm-08.jpg" alt="Foto de Teckel Bar y Tapas en Google Maps" loading="lazy" decoding="async" width="480" height="640"><span class="gallery-zoom">+</span></button>
+        <button class="gallery-item" type="button" data-full="img/gm-10.jpg" data-alt="Teckel Bar y Tapas - foto 10"><img src="img/gm-10.jpg" alt="Foto de Teckel Bar y Tapas en Google Maps" loading="lazy" decoding="async" width="480" height="640"><span class="gallery-zoom">+</span></button>
+        <button class="gallery-item" type="button" data-full="img/gm-13.jpg" data-alt="Teckel Bar y Tapas - foto 11"><img src="img/gm-13.jpg" alt="Foto de Teckel Bar y Tapas en Google Maps" loading="lazy" decoding="async" width="480" height="640"><span class="gallery-zoom">+</span></button>
+        <button class="gallery-item" type="button" data-full="img/gm-17.jpg" data-alt="Teckel Bar y Tapas - foto 12"><img src="img/gm-17.jpg" alt="Foto de Teckel Bar y Tapas en Google Maps" loading="lazy" decoding="async" width="480" height="480"><span class="gallery-zoom">+</span></button>
+      </div>
+      <div class="gallery-footer">
+        <a class="btn btn-secondary" href="https://www.google.com/maps/place/?q=place_id:ChIJY_HAkmPfbA0R7mhoR9tkcmI" target="_blank" rel="noopener">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 12-9 12S3 17 3 10a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          Ver todas las fotos en Google Maps
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu / Carta -->
+  <section class="section" id="carta">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Nuestra carta</p>
+          <h2>Sabores para compartir, <span class="highlight">precios claros</span></h2>
+          <p class="section-lead">Una selección de nuestra carta con precios. Para ver disponibilidad del día o sugerencias, pregúntanos cuando nos llames.</p>
+        </div>
+      </div>
+
+      <div class="menu-tabs" role="tablist" aria-label="Categorías de la carta">
+        <button class="tab active" role="tab" aria-selected="true" aria-controls="panel-entrantes" data-tab="entrantes" id="tab-entrantes">Ensaladas y entrantes</button>
+        <button class="tab" role="tab" aria-selected="false" aria-controls="panel-tostas" data-tab="tostas" id="tab-tostas" tabindex="-1">Tostas y molletes</button>
+        <button class="tab" role="tab" aria-selected="false" aria-controls="panel-raciones" data-tab="raciones" id="tab-raciones" tabindex="-1">Revueltos y fritos</button>
+        <button class="tab" role="tab" aria-selected="false" aria-controls="panel-carnes" data-tab="carnes" id="tab-carnes" tabindex="-1">Carnes</button>
+      </div>
+
+      <div class="menu-panels">
+        <!-- Entrantes -->
+        <div class="menu-panel active" role="tabpanel" id="panel-entrantes" aria-labelledby="tab-entrantes" data-panel="entrantes">
+          <div class="menu-grid">
+            <div class="menu-item"><div class="menu-item-top"><h3 class="menu-name">Salmorejo con jamón y huevo</h3><span class="menu-price">5,00 €</span></div><p class="menu-desc">Cremoso y fresquito, el clásico que nunca falla.</p></div>
+            <div class="menu-item"><div class="menu-item-top"><h3 class="menu-name">Ensaladilla rusa</h3><span class="menu-price">6,00 €</span></div><p class="menu-desc">La de siempre, bien hecha y con cariño.</p></div>
+            <div class="menu-item"><div class="menu-item-top"><h3 class="menu-name">Ensaladilla de gamba</h3><span class="menu-price">6,30 €</span></div><p class="menu-desc">Con un toque marinero para compartir.</p></div>
+            <div class="menu-item"><div class="menu-item-top"><h3 class="menu-name">Patatas bravas</h3><span class="menu-price">6,00 €</span></div><p class="menu-desc">Crujientes por fuera, tiernas por dentro.</p></div>
+            <div class="menu-item"><div class="menu-item-top"><h3 class="menu-name">Berenjenas con miel de caña</h3><span class="menu-price">8,00 €</span></div><p class="menu-desc">El contraste dulce-salado que engancha.</p></div>
+            <div class="menu-item"><div class="menu-item-top"><h3 class="menu-name">Tortilla de patatas</h3><span class="menu-price">9,00 €</span></div><p class="menu-desc">Jugosa, como en casa.</p></div>
+            <div class="menu-item"><div class="menu-item-top"><h3 class="menu-name">Tomate con ventresca</h3><span class="menu-price">9,00 €</span></div><p class="menu-desc">Tomate bueno y ventresca de calidad.</p></div>
+            <div class="menu-item"><div class="menu-item-top"><h3 class="menu-name">Queso provolone con mermelada de tomate</h3><span class="menu-price">9,50 €</span></div><p class="menu-desc">Fundido y con un punto dulce irresistible.</p></div>
+            <div class="menu-item"><div class="menu-item-top"><h3 class="menu-name">Boquerones en vinagre</h3><span class="menu-price">10,00 €</span></div><p class="menu-desc">Frescos y bien aliñados.</p></div>
+            <div class="menu-item"><div class="menu-item-top"><h3 class="menu-name">Patatas cheese bacon</h3><span class="menu-price">13,00 €</span></div><p class="menu-desc">Para los que van a por todas.</p></div>
+            <div class="menu-item"><div class="menu-item-top"><h3 class="menu-name">Ensalada Teckel</h3><span class="menu-price">13,00 €</span></div><p class="menu-desc">La especial de la casa, completa y sabrosa.</p></div>
+            <div class="menu-item"><div class="menu-item-top"><h3 class="menu-name">Ensalada de queso de cabra y nueces</h3><span class="menu-price">14,00 €</span></div><p class="menu-desc">Suave, crujiente y muy equilibrada.</p></div>
+            <div class="menu-item"><div class="menu-item-top"><h3 class="menu-name">Ensalada César</h3><span class="menu-price">15,00 €</span></div><p class="menu-desc">Un clásico bien servido.</p></div>
+            <div class="menu-item"><div class="menu-item-top"><h3 class="menu-name">Plato de queso viejo añejo</h3><span class="menu-price">18,00 €</span></div><p class="menu-desc">Para los amantes del buen queso.</p></div>
+            <div class="menu-item"><div class="menu-item-top"><h3 class="menu-name">Jamón ibérico 100% bellota (100 g)</h3><span class="menu-price">30,00 €</span></div><p class="menu-desc">Corte de calidad para un capricho de los buenos.</p></div>
+          </div>
+        </div>
+
+        <!-- Tostas y molletes -->
+        <div class="menu-panel" role="tabpanel" id="panel-tostas" aria-labelledby="tab-tostas" data-panel="tostas" hidden>
+          <div class="menu-subhead">
+            <h3>Tostas</h3>
+            <p>Bocados pequeños, sabor grande.</p>
+          </div>
+          <div class="menu-grid">
+            <div class="menu-item"><div class="menu-item-top"><h3 class="menu-name">Tosta de anchoa del Cantábrico</h3><span class="menu-price">3,50 €</span></div><p class="menu-desc">Intensa y con producto de primera.</p></div>
+            <div class="menu-item"><div class="menu-item-top"><h3 class="menu-name">Tosta de ventresca</h3><span class="menu-price">4,00 €</span></div><p class="menu-desc">Suave, melosa y muy apetitosa.</p></div>
+            <div class="menu-item"><div class="menu-item-top"><h3 class="menu-name">Tosta de sardinas ahumadas</h3><span class="menu-price">4,50 €</span></div><p class="menu-desc">Con un toque ahumado delicioso.</p></div>
+            <div class="menu-item"><div class="menu-item-top"><h3 class="menu-name">Tosta de salmón ahumado con Philadelphia</h3><span class="menu-price">4,50 €</span></div><p class="menu-desc">Cremosa y fresca a partes iguales.</p></div>
+          </div>
+
+          <div class="menu-subhead menu-subhead-spaced">
+            <h3>Molletes</h3>
+            <p>Calentitos y bien rellenos. Pregunta por el precio de los molletes del día.</p>
+          </div>
+          <div class="menu-grid">
+            <div class="menu-item"><div class="menu-item-top"><h3 class="menu-name">Mollete de queso semicurado</h3><span class="menu-price">7,00 €</span></div><p class="menu-desc">Sencillo y delicioso.</p></div>
+            <div class="menu-item"><div class="menu-item-top"><h3 class="menu-name">Mollete de jamón ibérico</h3><span class="menu-price">7,50 €</span></div><p class="menu-desc">El clásico que siempre acierta.</p></div>
+            <div class="menu-item"><div class="menu-item-top"><h3 class="menu-name">Mollete de ventresca con tomate</h3><span class="menu-price">Consultar</span></div><p class="menu-desc">Fresco y con mucho sabor.</p></div>
+            <div class="menu-item"><div class="menu-item-top"><h3 class="menu-name">Mollete serranito</h3><span class="menu-price">Consultar</span></div><p class="menu-desc">Un bocado contundente y muy nuestro.</p></div>
+            <div class="menu-item"><div class="menu-item-top"><h3 class="menu-name">Mollete de tortilla de patata</h3><span class="menu-price">Consultar</span></div><p class="menu-desc">Confort food en versión mollete.</p></div>
+            <div class="menu-item"><div class="menu-item-top"><h3 class="menu-name">Mollete de salmón con Philadelphia</h3><span class="menu-price">Consultar</span></div><p class="menu-desc">Suave y cremoso.</p></div>
+            <div class="menu-item"><div class="menu-item-top"><h3 class="menu-name">Mollete de anchoas con queso y tomate</h3><span class="menu-price">Consultar</span></div><p class="menu-desc">El punto salado perfecto.</p></div>
+          </div>
+        </div>
+
+        <!-- Revueltos y fritos -->
+        <div class="menu-panel" role="tabpanel" id="panel-raciones" aria-labelledby="tab-raciones" data-panel="raciones" hidden>
+          <div class="menu-subhead">
+            <h3>Revueltos</h3>
+            <p>Al punto, con buenos ingredientes.</p>
+          </div>
+          <div class="menu-grid">
+            <div class="menu-item"><div class="menu-item-top"><h3 class="menu-name">Revuelto de gulas con gambas</h3><span class="menu-price">13,00 €</span></div><p class="menu-desc">Un clásico que siempre apetece.</p></div>
+            <div class="menu-item"><div class="menu-item-top"><h3 class="menu-name">Revuelto con setas, gambas y jamón</h3><span class="menu-price">14,00 €</span></div><p class="menu-desc">Sabroso y muy completo.</p></div>
+            <div class="menu-item"><div class="menu-item-top"><h3 class="menu-name">Revuelto de bacalao con patatas paja</h3><span class="menu-price">14,50 €</span></div><p class="menu-desc">El toque crujiente lo cambia todo.</p></div>
+            <div class="menu-item"><div class="menu-item-top"><h3 class="menu-name">Revuelto de salmón, bacalao y gambas</h3><span class="menu-price">15,00 €</span></div><p class="menu-desc">Generoso y lleno de sabor a mar.</p></div>
+          </div>
+
+          <div class="menu-subhead menu-subhead-spaced">
+            <h3>Fritos caseros</h3>
+            <p>Crujientes, doraditos y hechos para compartir.</p>
+          </div>
+          <div class="menu-grid">
+            <div class="menu-item"><div class="menu-item-top"><h3 class="menu-name">Croquetas de cocido</h3><span class="menu-price">8,00 €</span></div><p class="menu-desc">Cremosas por dentro, con sabor de casa.</p></div>
+            <div class="menu-item"><div class="menu-item-top"><h3 class="menu-name">Croquetas de rabo de toro</h3><span class="menu-price">8,00 €</span></div><p class="menu-desc">Melosas y con mucho carácter.</p></div>
+            <div class="menu-item"><div class="menu-item-top"><h3 class="menu-name">Croquetas de espinacas, bacalao y piñones</h3><span class="menu-price">8,00 €</span></div><p class="menu-desc">Una combinación diferente y muy rica.</p></div>
+            <div class="menu-item"><div class="menu-item-top"><h3 class="menu-name">Bolitas de flamenquín</h3><span class="menu-price">8,00 €</span></div><p class="menu-desc">El sabor cordobés en formato bocado.</p></div>
+            <div class="menu-item"><div class="menu-item-top"><h3 class="menu-name">Solomillo de pollo</h3><span class="menu-price">8,00 €</span></div><p class="menu-desc">Tierno y crujiente.</p></div>
+            <div class="menu-item"><div class="menu-item-top"><h3 class="menu-name">Pollo Kentaki</h3><span class="menu-price">8,00 €</span></div><p class="menu-desc">Dorado y súper crujiente.</p></div>
+            <div class="menu-item"><div class="menu-item-top"><h3 class="menu-name">Pollo cajún</h3><span class="menu-price">8,00 €</span></div><p class="menu-desc">Con un toque de especias que alegra.</p></div>
+            <div class="menu-item"><div class="menu-item-top"><h3 class="menu-name">Choco frito</h3><span class="menu-price">9,00 €</span></div><p class="menu-desc">Un imprescindible del sur.</p></div>
+            <div class="menu-item"><div class="menu-item-top"><h3 class="menu-name">Calamares fritos</h3><span class="menu-price">9,00 €</span></div><p class="menu-desc">Tiernos y recién hechos.</p></div>
+            <div class="menu-item"><div class="menu-item-top"><h3 class="menu-name">Bacalao frito</h3><span class="menu-price">9,00 €</span></div><p class="menu-desc">En su punto, jugoso y sabroso.</p></div>
+          </div>
+        </div>
+
+        <!-- Carnes -->
+        <div class="menu-panel" role="tabpanel" id="panel-carnes" aria-labelledby="tab-carnes" data-panel="carnes" hidden>
+          <div class="menu-grid">
+            <div class="menu-item"><div class="menu-item-top"><h3 class="menu-name">Solomillo a la plancha (salsa verde o roja)</h3><span class="menu-price">16,00 €</span></div><p class="menu-desc">A tu gusto, con la salsa que más te apetezca.</p></div>
+            <div class="menu-item"><div class="menu-item-top"><h3 class="menu-name">Carrillada</h3><span class="menu-price">18,50 €</span></div><p class="menu-desc">Tierna, melosa y llena de sabor.</p></div>
+            <div class="menu-item"><div class="menu-item-top"><h3 class="menu-name">Solomillo relleno de queso de cabra y cebolla caramelizada</h3><span class="menu-price">19,00 €</span></div><p class="menu-desc">Una mezcla dulce y cremosa que conquista.</p></div>
+            <div class="menu-item"><div class="menu-item-top"><h3 class="menu-name">Rabo de toro</h3><span class="menu-price">19,50 €</span></div><p class="menu-desc">Tradición en plato, lento y sabroso.</p></div>
+          </div>
+          <div class="menu-note-box">
+            <span class="menu-note-icon" aria-hidden="true">ℹ️</span>
+            <p><strong>Nota:</strong> Los precios y algunos platos pueden variar según temporada o disponibilidad. Si tienes alguna alergia o intolerancia, dínoslo al pedir. Los iconos de alérgenos estaban disponibles en la carta original.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Reservas / CTA -->
+  <section class="section section-accent" id="reservas">
+    <div class="container reserve-grid">
+      <div class="reserve-copy">
+        <p class="eyebrow">Reserva tu mesa</p>
+        <h2>¿Quedamos en <span class="highlight">Teckel</span>?</h2>
+        <p class="section-lead">Llámanos o escríbenos por WhatsApp y te guardamos sitio. Ideal para un tapeo improvisado, una comida con amigos o una cena tranquila en el centro.</p>
+        <div class="reserve-actions">
+          <a class="btn btn-primary" href="tel:+34657245383">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.15 12.81 19.79 19.79 0 0 1 1.08 4.16 2 2 0 0 1 3.06 2h3a2 2 0 0 1 2 1.72c.13 1 .37 1.98.72 2.92a2 2 0 0 1-.45 2.11L7.09 10a16 16 0 0 0 6.91 6.91l1.27-1.27a2 2 0 0 1 2.11-.45c.94.35 1.92.59 2.92.72A2 2 0 0 1 22 17.92z"/></svg>
+            Llamar: 657 24 53 83
+          </a>
+          <a class="btn btn-whatsapp" href="https://wa.me/34657245383?text=Hola%20Teckel%2C%20me%20gustar%C3%ADa%20reservar%20una%20mesa." target="_blank" rel="noopener">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+            WhatsApp
+          </a>
+        </div>
+        <p class="reserve-small">Consejo: si venís en grupo o en fin de semana, mejor llama con un poquito de antelación.</p>
+      </div>
+      <div class="reserve-card">
+        <div class="reserve-card-inner">
+          <div class="reserve-card-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/><path d="m9 16 2 2 4-5"/></svg>
+          </div>
+          <h3>Pide cita / reserva fácil</h3>
+          <ul class="check-list">
+            <li><span class="check">✓</span><span>Dinos para cuántas personas vienes</span></li>
+            <li><span class="check">✓</span><span>El día y la hora que prefieres</span></li>
+            <li><span class="check">✓</span><span>Tu nombre y un teléfono de contacto</span></li>
+          </ul>
+          <div class="reserve-card-example">
+            <p class="example-label">Ejemplo de mensaje</p>
+            <p class="example-text">“Hola, soy Ana. Quisiera reservar para 4 personas el viernes a las 21:00. ¿Tenéis mesa?”</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Horario y ubicación -->
+  <section class="section" id="horario">
+    <div class="container info-grid">
+      <div class="info-block">
+        <p class="eyebrow">Cuándo venir</p>
+        <h2>Horario</h2>
+        <p class="section-lead">Abiertos casi toda la semana para que te escapes cuando te apetezca.</p>
+        <div class="hours-card">
+          <div class="hours-row">
+            <span class="hours-day">Lunes a sábado</span>
+            <span class="hours-time">7:30 – 00:00</span>
+          </div>
+          <div class="hours-row hours-row-closed">
+            <span class="hours-day">Domingo</span>
+            <span class="hours-time">Cerrado</span>
+          </div>
+        </div>
+        <p class="hours-note">* El horario puede variar en festivos. Si vienes en una fecha especial, llámanos para confirmarlo.</p>
+
+        <div class="comfort-box">
+          <h3>Detalles que suman</h3>
+          <ul class="comfort-list">
+            <li>
+              <span class="comfort-icon">♿</span>
+              <span>Entrada accesible para silla de ruedas</span>
+            </li>
+            <li>
+              <span class="comfort-icon">🚻</span>
+              <span>Aseo adaptado</span>
+            </li>
+            <li>
+              <span class="comfort-icon">📍</span>
+              <span>En pleno centro de Córdoba</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="info-block" id="contacto">
+        <p class="eyebrow">Dónde estamos</p>
+        <h2>Encuéntranos fácil</h2>
+        <p class="section-lead">Estamos en el centro, a un paso de todo. Ven a vernos o abre la ruta directa en tu mapa.</p>
+
+        <div class="contact-card">
+          <div class="contact-row">
+            <div class="contact-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 12-9 12S3 17 3 10a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <p class="contact-label">Dirección</p>
+              <p class="contact-value">C. Córdoba de Veracruz, 1<br>14008 Córdoba (Centro)</p>
+            </div>
+          </div>
+          <div class="contact-row">
+            <div class="contact-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.15 12.81 19.79 19.79 0 0 1 1.08 4.16 2 2 0 0 1 3.06 2h3a2 2 0 0 1 2 1.72c.13 1 .37 1.98.72 2.92a2 2 0 0 1-.45 2.11L7.09 10a16 16 0 0 0 6.91 6.91l1.27-1.27a2 2 0 0 1 2.11-.45c.94.35 1.92.59 2.92.72A2 2 0 0 1 22 17.92z"/></svg>
+            </div>
+            <div>
+              <p class="contact-label">Teléfono / reservas</p>
+              <p class="contact-value"><a class="contact-link" href="tel:+34657245383">657 24 53 83</a></p>
+            </div>
+          </div>
+          <a class="btn btn-secondary btn-full" href="https://www.google.com/maps/search/?api=1&query=Teckel+Bar+%26+Tapas+C%C3%B3rdoba+de+Veracruz+1+C%C3%B3rdoba" target="_blank" rel="noopener">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 12-9 12S3 17 3 10a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            Cómo llegar
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="logo.jpg" alt="" class="footer-logo" width="56" height="56" aria-hidden="true">
+        <div>
+          <p class="footer-name">Teckel Bar &amp; Tapas</p>
+          <p class="footer-tag">Tapas con cariño en Córdoba</p>
+        </div>
+      </div>
+      <div class="footer-contact">
+        <a href="tel:+34657245383">657 24 53 83</a>
+        <span class="footer-sep" aria-hidden="true">·</span>
+        <span>C. Córdoba de Veracruz, 1, Córdoba</span>
+      </div>
+      <p class="footer-copy">© <span id="year"></span> Teckel Bar &amp; Tapas. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Mobile sticky call -->
+  <a class="mobile-call" href="tel:+34657245383" aria-label="Llamar para reservar">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.15 12.81 19.79 19.79 0 0 1 1.08 4.16 2 2 0 0 1 3.06 2h3a2 2 0 0 1 2 1.72c.13 1 .37 1.98.72 2.92a2 2 0 0 1-.45 2.11L7.09 10a16 16 0 0 0 6.91 6.91l1.27-1.27a2 2 0 0 1 2.11-.45c.94.35 1.92.59 2.92.72A2 2 0 0 1 22 17.92z"/></svg>
+    <span>Reservar por teléfono</span>
+  </a>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Foto ampliada" hidden>
+    <button class="lightbox-close" id="lightboxClose" aria-label="Cerrar foto">&times;</button>
+    <button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Foto anterior">&#8249;</button>
+    <img id="lightboxImg" src="" alt="">
+    <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Foto siguiente">&#8250;</button>
+    <p class="lightbox-count" id="lightboxCount"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
